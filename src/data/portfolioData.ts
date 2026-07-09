@@ -169,7 +169,7 @@ export const portfolioData: PortfolioData = {
         "Secure profile edit controls with metadata validations"
       ],
       stats: { label: "Inventory Accuracy", value: "100%" },
-      githubUrl: "https://github.com/sankethcc/pro1",
+      githubUrl: "https://github.com/sankethcc/click-connect",
       liveUrl: "https://sanket-click-connect.netlify.app"
     }
   ],
@@ -199,12 +199,12 @@ export const portfolioData: PortfolioData = {
     {
       name: "React.js Developer Certification",
       issuer: "Udemy & LinkedIn Learning",
-      link: "https://drive.google.com/drive/folders/1KvF-Sv"
+      link: "https://drive.google.com/file/d/1PpJB8ThvaOc6aA2sWgw1oUDdbM5ZuZUl/view?usp=drive_link"
     },
     {
       name: "Advanced JavaScript & Algorithms",
       issuer: "HackerRank & Udemy",
-      link: "https://drive.google.com/drive/folders/1KvF-Sv"
+      link: "https://drive.google.com/file/d/1BIs3lWKkFpgKrtIoh8ebraX2rHbUJOuz/view?usp=drive_link"
     }
   ],
   education: {

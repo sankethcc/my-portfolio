@@ -57,7 +57,7 @@ export const Hero: React.FC = () => {
       className="relative min-h-[95vh] flex flex-col justify-center items-center px-6 py-20 overflow-hidden bg-dot-matrix"
     >
       {/* Background radial overlay to fade dot matrix on edges */}
-      <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-background pointer-events-none z-0" />
+      <div className="absolute inset-0 bg-linear-to-t from-background via-transparent to-background pointer-events-none z-0" />
       <div className="absolute inset-0 bg-radial-gradient from-transparent via-background/60 to-background pointer-events-none z-0" />
 
       {/* Floating Ambient Gradient Orbs */}
@@ -65,12 +65,12 @@ export const Hero: React.FC = () => {
         <motion.div
           variants={orbVariants}
           animate="animate1"
-          className="absolute top-1/4 left-1/4 -translate-x-1/2 -translate-y-1/2 w-[350px] sm:w-[500px] h-[350px] sm:h-[500px] rounded-full bg-accent-indigo/10 blur-[80px] sm:blur-[120px]"
+          className="absolute top-1/4 left-1/4 -translate-x-1/2 -translate-y-1/2 w-87.5 sm:w-125 h-87.5 sm:h-125 rounded-full bg-accent-indigo/10 blur-[80px] sm:blur-[120px]"
         />
         <motion.div
           variants={orbVariants}
           animate="animate2"
-          className="absolute bottom-1/4 right-1/4 translate-x-1/2 translate-y-1/2 w-[300px] sm:w-[450px] h-[300px] sm:h-[450px] rounded-full bg-accent-cyan/10 blur-[80px] sm:blur-[125px]"
+          className="absolute bottom-1/4 right-1/4 translate-x-1/2 translate-y-1/2 w-75 sm:w-112.5 h-75 sm:h-112.5 rounded-full bg-accent-cyan/10 blur-[80px] sm:blur-[125px]"
         />
       </div>
 
@@ -128,13 +128,14 @@ export const Hero: React.FC = () => {
               variant="gradient"
               size="lg"
               className="w-full sm:w-auto"
+              target=""
             >
               View Projects
               <ArrowUpRight className="w-4 h-4" />
             </Button>
 
             <Button
-              href="https://drive.google.com/drive/folders/1KvF-Sv"
+              href="https://drive.google.com/drive/folders/1KvF-Svx4tVi4oK4Swn51C8F4_cdUPA85"
               variant="secondary"
               size="lg"
               className="w-full sm:w-auto"
@@ -169,10 +170,10 @@ export const Hero: React.FC = () => {
           variants={childVariants}
           className="lg:col-span-5 flex justify-center items-center w-full"
         >
-          <div className="relative w-64 h-64 sm:w-80 sm:h-80 lg:w-[350px] lg:h-[350px] group">
+          <div className="relative w-64 h-64 sm:w-80 sm:h-80 lg:w-87.5 lg:h-87.5 group">
             {/* Ambient background glow behind picture */}
-            <div className="absolute -inset-1.5 rounded-3xl bg-gradient-to-tr from-accent-indigo via-blue-500 to-accent-cyan opacity-40 blur-xl group-hover:opacity-60 transition duration-1000 group-hover:duration-200" />
-            
+            <div className="absolute -inset-1.5 rounded-3xl bg-linear-to-tr from-accent-indigo via-blue-500 to-accent-cyan opacity-40 blur-xl group-hover:opacity-60 transition duration-1000 group-hover:duration-200" />
+
             {/* The portrait card frame */}
             <div className="relative w-full h-full rounded-3xl overflow-hidden border border-white/10 bg-neutral-900/40 backdrop-blur-md p-2 flex items-center justify-center">
               <Image
@@ -184,7 +185,7 @@ export const Hero: React.FC = () => {
                 priority
               />
               {/* Inner subtle shining overlay */}
-              <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent pointer-events-none" />
+              <div className="absolute inset-0 bg-linear-to-t from-black/50 via-transparent to-transparent pointer-events-none" />
             </div>
           </div>
         </motion.div>

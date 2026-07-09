@@ -29,7 +29,7 @@ export const Projects: React.FC = () => {
               <span className="w-2.5 h-2.5 rounded-full bg-amber-500/80" />
               <span className="w-2.5 h-2.5 rounded-full bg-emerald-500/80" />
             </div>
-            <div className="px-3 py-0.5 rounded bg-white/5 text-[8px] text-neutral-500 max-w-[120px] truncate">
+            <div className="px-3 py-0.5 rounded bg-white/5 text-[8px] text-neutral-500 max-w-30 truncate">
               bihub-dashboard.dev
             </div>
             <div className="w-8" />
@@ -48,7 +48,7 @@ export const Projects: React.FC = () => {
                 <div className="flex-1 bg-accent-indigo/30 border-t border-accent-indigo h-[60%]" />
                 <div className="flex-1 bg-accent-indigo/40 border-t border-accent-indigo h-[50%]" />
                 <div className="flex-1 bg-accent-indigo/60 border-t border-accent-indigo h-[80%]" />
-                <div className="flex-1 bg-gradient-to-t from-accent-indigo to-accent-cyan h-[95%]" />
+                <div className="flex-1 bg-linear-to-t from-accent-indigo to-accent-cyan h-[95%]" />
               </div>
             </div>
             <div className="col-span-1 flex flex-col gap-2">
@@ -81,7 +81,7 @@ export const Projects: React.FC = () => {
               <span className="w-2.5 h-2.5 rounded-full bg-amber-500/80" />
               <span className="w-2.5 h-2.5 rounded-full bg-emerald-500/80" />
             </div>
-            <div className="px-3 py-0.5 rounded bg-white/5 text-[8px] text-neutral-500 max-w-[120px] truncate">
+            <div className="px-3 py-0.5 rounded bg-white/5 text-[8px] text-neutral-500 max-w-30 truncate">
               neobyt-secure.gateway
             </div>
             <div className="w-8" />
@@ -122,7 +122,7 @@ export const Projects: React.FC = () => {
             <span className="w-2.5 h-2.5 rounded-full bg-amber-500/80" />
             <span className="w-2.5 h-2.5 rounded-full bg-emerald-500/80" />
           </div>
-          <div className="px-3 py-0.5 rounded bg-white/5 text-[8px] text-neutral-500 max-w-[120px] truncate">
+          <div className="px-3 py-0.5 rounded bg-white/5 text-[8px] text-neutral-500 max-w-30 truncate">
             clicknconnect.store
           </div>
           <div className="w-8" />
@@ -224,11 +224,11 @@ export const Projects: React.FC = () => {
             >
               <GlassCard
                 glowColor="rgba(217, 70, 239, 0.08)"
-                className="p-6 sm:p-10 border border-white/5 bg-white/[0.01]"
+                className="p-6 sm:p-10 border border-white/5 bg-white/1"
               >
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
                   {/* Visual Side */}
-                  <div className="lg:col-span-5 h-[240px] sm:h-[320px] lg:h-auto flex flex-col">
+                  <div className="lg:col-span-5 h-60 sm:h-80 lg:h-auto flex flex-col">
                     {renderVisualMockup(project)}
                   </div>
 
@@ -323,21 +323,15 @@ export const Projects: React.FC = () => {
                         )}
                         {project.liveUrl && (
                           <Button
-
+                            href={project.liveUrl}
                             variant="primary"
                             size="sm"
-                            className="w-full sm:w-auto text-[11px]"
+                            className="w-full sm:w-auto text-[11px] flex items-center gap-1 text-nowrap"
 
                           >
-                            <a
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              href={project.liveUrl}
-                              className="flex items-center gap-1"
-                            >
-                              <Eye className="w-3.5 h-3.5" />
-                              Live Demo
-                            </a>
+
+                            <Eye className="w-3.5 h-3.5" />
+                            Live Demo
                           </Button>
                         )}
                       </div>

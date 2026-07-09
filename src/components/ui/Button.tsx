@@ -8,6 +8,7 @@ interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
   variant?: "primary" | "secondary" | "ghost" | "gradient";
   size?: "sm" | "md" | "lg";
   href?: string;
+  target?: string;
   className?: string;
   children: React.ReactNode;
 }
@@ -16,6 +17,7 @@ export const Button: React.FC<ButtonProps> = ({
   variant = "primary",
   size = "md",
   href,
+  target = "_blank",
   className = "",
   children,
   ...props
@@ -50,7 +52,7 @@ export const Button: React.FC<ButtonProps> = ({
 
   if (href) {
     return (
-      <Link href={href} className="inline-block">
+      <Link href={href} target={target} className="inline-block" rel="noopener noreferrer">
         <motion.div
           whileHover={{ scale: 1.02 }}
           whileTap={{ scale: 0.98 }}

@@ -39,7 +39,7 @@ export const Certifications: React.FC = () => {
         <div className="lg:col-span-5 flex flex-col justify-between">
           <GlassCard
             glowColor="rgba(6, 182, 212, 0.1)"
-            className="p-8 sm:p-10 border border-white/5 bg-white/[0.01] flex-1 flex flex-col justify-between"
+            className="p-8 sm:p-10 border border-white/5 bg-white/1 flex-1 flex flex-col justify-between"
           >
             <div>
               <div className="p-3 bg-white/5 border border-white/10 rounded-2xl w-fit flex items-center justify-center mb-8">
@@ -58,7 +58,7 @@ export const Certifications: React.FC = () => {
                 {portfolioData.education.details}
               </p>
             </div>
-            
+
             <div className="pt-6 border-t border-white/5 flex justify-between items-center text-xs text-neutral-500 font-medium">
               <span>{portfolioData.education.year}</span>
               <span className="text-neutral-300">Vinoba Bhave University</span>
@@ -73,7 +73,7 @@ export const Certifications: React.FC = () => {
               <GlassCard
                 key={cert.name + idx}
                 glowColor="rgba(99, 102, 241, 0.12)"
-                className="p-6 border border-white/5 bg-white/[0.01]"
+                className="p-6 border border-white/5 bg-white/1"
               >
                 <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
                   <div className="flex items-center gap-4">
